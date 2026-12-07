@@ -11,7 +11,6 @@
        width="100%">
 </div>
 
-### FLIGO PADONOU
 ### Ingénieur Géomaticien – Cartographe
 
 **Géomatique | SIG | Cartographie | Analyse spatiale | Bases de données géographiques**
