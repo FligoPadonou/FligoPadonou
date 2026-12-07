@@ -5,7 +5,11 @@
 <!-- ================================================== -->
 
 <div align="center">
-
+<div align="center">
+  <img src="banniere-fligo.png"
+       alt="Bannière professionnelle de Fligo Padonou"
+       width="100%">
+</div>
 # 👋 Bienvenue sur mon espace GitHub !
 
 ### FLIGO PADONOU
