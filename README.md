@@ -71,7 +71,11 @@ Vous y retrouverez différentes productions SIG classées par thématique.
 **📌 Galerie cartographique 
 
 [➡️ Accéder à mon futur portfolio cartographique](#-portfolio-cartographique--mapping-portfolio)
+<div align="center">
 
+[![Découvrir mon portfolio](https://img.shields.io/badge/D%C3%89COUVRIR-MON_PORTFOLIO_CARTOGRAPHIQUE-008FA8?style=for-the-badge&logo=googleearth&logoColor=white)](./portfolio-cartographique/README.md)
+
+</div>
 ---
 
 # 💻 04. MES COMPÉTENCES TECHNIQUES | TECHNICAL SKILLS
