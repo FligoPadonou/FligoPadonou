@@ -63,14 +63,17 @@ Cette rubrique présente mes travaux, études et expérimentations dans le domai
 
 ## 🗺️ 03. PORTFOLIO CARTOGRAPHIQUE | MAPPING PORTFOLIO
 
-Bienvenue dans mon espace dédié à la présentation de mes réalisations cartographiques.
 
-Vous y retrouverez différentes productions SIG classées par thématique.
+<div align="center">
 
+### 🌍 DÉCOUVREZ MES RÉALISATIONS CARTOGRAPHIQUES
 
-[![Découvrir mon portfolio](https://img.shields.io/badge/D%C3%89COUVRIR-MON_PORTFOLIO_CARTOGRAPHIQUE-008FA8?style=for-the-badge&logo=googleearth&logoColor=white)](./portfolio-cartographique/README.md)
+[![Portfolio Cartographique](https://img.shields.io/badge/D%C3%89COUVRIR-MON_PORTFOLIO_CARTOGRAPHIQUE-008FA8?style=for-the-badge&logo=googleearth&logoColor=white)](./portfolio-cartographique/README.md)
+
+*Explorez mes projets, mes analyses spatiales et mes productions cartographiques.*
 
 </div>
+
 ---
 
 # 💻 04. MES COMPÉTENCES TECHNIQUES | TECHNICAL SKILLS
